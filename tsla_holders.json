@@ -1,0 +1,214 @@
+{
+  "quoteSummary": {
+    "result": [
+      {
+        "insiderHolders": {
+          "holders": [
+            {
+              "maxAge": 1,
+              "name": "BAGLINO ANDREW D",
+              "relation": "Officer",
+              "url": "",
+              "transactionDescription": "Sale",
+              "latestTransDate": {
+                "raw": 1711929600,
+                "fmt": "2024-04-01"
+              },
+              "positionDirect": {
+                "raw": 31230,
+                "fmt": "31.23k",
+                "longFmt": "31,230"
+              },
+              "positionDirectDate": {
+                "raw": 1711929600,
+                "fmt": "2024-04-01"
+              }
+            },
+            {
+              "maxAge": 1,
+              "name": "DENHOLM ROBYN M",
+              "relation": "Director",
+              "url": "",
+              "transactionDescription": "Sale",
+              "latestTransDate": {
+                "raw": 1746489600,
+                "fmt": "2025-05-06"
+              },
+              "positionDirect": {
+                "raw": 85000,
+                "fmt": "85k",
+                "longFmt": "85,000"
+              },
+              "positionDirectDate": {
+                "raw": 1746489600,
+                "fmt": "2025-05-06"
+              }
+            },
+            {
+              "maxAge": 1,
+              "name": "EHRENPREIS IRA MATTHEW",
+              "relation": "Director",
+              "url": "",
+              "transactionDescription": "Sale",
+              "latestTransDate": {
+                "raw": 1748304000,
+                "fmt": "2025-05-27"
+              },
+              "positionDirect": {
+                "raw": 855394,
+                "fmt": "855.39k",
+                "longFmt": "855,394"
+              },
+              "positionDirectDate": {
+                "raw": 1748304000,
+                "fmt": "2025-05-27"
+              }
+            },
+            {
+              "maxAge": 1,
+              "name": "GEBBIA JOSEPH",
+              "relation": "Director",
+              "url": "",
+              "transactionDescription": "Purchase",
+              "latestTransDate": {
+                "raw": 1745452800,
+                "fmt": "2025-04-24"
+              },
+              "positionIndirect": {
+                "raw": 4111,
+                "fmt": "4.11k",
+                "longFmt": "4,111"
+              },
+              "positionIndirectDate": {
+                "raw": 1745452800,
+                "fmt": "2025-04-24"
+              }
+            },
+            {
+              "maxAge": 1,
+              "name": "MURDOCH JAMES RUPERT",
+              "relation": "Director",
+              "url": "",
+              "transactionDescription": "Sale",
+              "latestTransDate": {
+                "raw": 1767312000,
+                "fmt": "2026-01-02"
+              },
+              "positionIndirect": {
+                "raw": 734306,
+                "fmt": "734.31k",
+                "longFmt": "734,306"
+              },
+              "positionIndirectDate": {
+                "raw": 1767312000,
+                "fmt": "2026-01-02"
+              }
+            },
+            {
+              "maxAge": 1,
+              "name": "MUSK ELON REEVE",
+              "relation": "Chief Executive Officer",
+              "url": "",
+              "transactionDescription": "Stock Gift",
+              "latestTransDate": {
+                "raw": 1767052800,
+                "fmt": "2025-12-30"
+              },
+              "positionIndirect": {
+                "raw": 932896000,
+                "fmt": "932.9M",
+                "longFmt": "932,896,000"
+              },
+              "positionIndirectDate": {
+                "raw": 1767052800,
+                "fmt": "2025-12-30"
+              }
+            },
+            {
+              "maxAge": 1,
+              "name": "MUSK KIMBAL J",
+              "relation": "Director",
+              "url": "",
+              "transactionDescription": "Sale",
+              "latestTransDate": {
+                "raw": 1765238400,
+                "fmt": "2025-12-09"
+              },
+              "positionDirect": {
+                "raw": 1376370,
+                "fmt": "1.38M",
+                "longFmt": "1,376,370"
+              },
+              "positionDirectDate": {
+                "raw": 1765238400,
+                "fmt": "2025-12-09"
+              }
+            },
+            {
+              "maxAge": 1,
+              "name": "TANEJA VAIBHAV",
+              "relation": "Chief Financial Officer",
+              "url": "",
+              "transactionDescription": "Sale",
+              "latestTransDate": {
+                "raw": 1765152000,
+                "fmt": "2025-12-08"
+              },
+              "positionDirect": {
+                "raw": 124757,
+                "fmt": "124.76k",
+                "longFmt": "124,757"
+              },
+              "positionDirectDate": {
+                "raw": 1765152000,
+                "fmt": "2025-12-08"
+              }
+            },
+            {
+              "maxAge": 1,
+              "name": "WILSON - THOMPSON KATHLEEN",
+              "relation": "Director",
+              "url": "",
+              "transactionDescription": "Sale",
+              "latestTransDate": {
+                "raw": 1736121600,
+                "fmt": "2025-01-06"
+              },
+              "positionDirect": {
+                "raw": 5400,
+                "fmt": "5.4k",
+                "longFmt": "5,400"
+              },
+              "positionDirectDate": {
+                "raw": 1736121600,
+                "fmt": "2025-01-06"
+              }
+            },
+            {
+              "maxAge": 1,
+              "name": "ZHU XIAOTONG",
+              "relation": "Officer",
+              "url": "",
+              "transactionDescription": "Sale",
+              "latestTransDate": {
+                "raw": 1757548800,
+                "fmt": "2025-09-11"
+              },
+              "positionIndirect": {
+                "raw": 47599,
+                "fmt": "47.6k",
+                "longFmt": "47,599"
+              },
+              "positionIndirectDate": {
+                "raw": 1757548800,
+                "fmt": "2025-09-11"
+              }
+            }
+          ],
+          "maxAge": 1
+        }
+      }
+    ],
+    "error": null
+  }
+}
